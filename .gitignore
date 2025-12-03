@@ -1,41 +1,30 @@
-# Prerequisites
-*.d
+# 可执行文件
+perm-wizard
 
-# Compiled Object files
-*.slo
-*.lo
+# 目标文件
 *.o
-*.obj
 
-# Precompiled Headers
-*.gch
-*.pch
+# 临时文件
+*.tmp
+*.temp
 
-# Linker files
-*.ilk
+# 日志文件
+*.log
 
-# Debugger Files
-*.pdb
+# 编辑器文件
+.vim/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+# 系统文件
+.DS_Store
+Thumbs.db
 
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
+# 测试输出
 *.out
-*.app
 
-# debug information files
-*.dwo
+# 构建目录
+build/

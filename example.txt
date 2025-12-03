@@ -1,0 +1,22 @@
+这是一个示例文件，用于测试Linux文件权限转换与分析工具。
+
+您可以使用以下命令来分析这个文件的权限：
+./perm-wizard -f example.txt
+
+或者修改文件权限后再次分析：
+chmod 755 example.txt
+./perm-wizard -f example.txt
+
+chmod 644 example.txt
+./perm-wizard -f example.txt
+
+chmod 700 example.txt
+./perm-wizard -f example.txt
+
+这个工具可以帮助您：
+1. 转换八进制权限和符号权限
+2. 分析文件的详细权限信息
+3. 检测安全风险
+4. 理解Linux权限系统的工作原理
+
+祝您使用愉快！
